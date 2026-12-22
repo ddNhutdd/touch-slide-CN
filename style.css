@@ -1,0 +1,13 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.card {
+    width: 100%;
+    min-width: 20px;
+    height: 200px;
+    background-color: red;
+    user-select: none;
+}
