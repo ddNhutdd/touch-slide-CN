@@ -48,3 +48,7 @@
 .sliderCN a {
     -webkit-user-drag: none !important;
 }
+
+.sliderCN img {
+    -webkit-user-drag: none !important;
+}

@@ -27,7 +27,6 @@ export default {
     plugins: [
         new CopyPlugin({
             patterns: [
-                { from: 'note.md', to: 'note.md' },
                 { from: 'index.js', to: 'index.js' },
                 {from: 'index.html', to: 'index.html' },
             ],

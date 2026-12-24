@@ -117,8 +117,8 @@ export default class TouchSlideCN {
 
     #pointerMoveHandler(event) {
         if (this.#isPointerDown) {
-            const distance = event.clientX - this.#startX;
-            if (distance > 5) {
+            const distance =event.clientX - this.#startX;
+            if (Math.abs(distance) > 5) {
                 this.#isDisableLink = true;
             }
             let distancePercent = (distance / this.#slideItemWidth) * 100;
